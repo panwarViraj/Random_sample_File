@@ -1,0 +1,11 @@
+this is for demostration of writing inside my file
+
+Summary
+
+Multithreading lets Python run multiple tasks at the same time (especially good for I/O-bound tasks).
+
+Use threading.Thread to create and manage threads.
+
+Use join() to ensure threads complete before the program exits.
+
+For CPU-heavy tasks → prefer multiprocessing instead.

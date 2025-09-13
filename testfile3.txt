@@ -1,0 +1,10 @@
+📂 Buffered Read and Write in Python
+
+When we read/write files, Python doesn’t always interact with the disk directly — instead, it uses a buffer (temporary memory).
+This makes file I/O much faster, because accessing memory is quicker than accessing the disk.
+
+✅ How buffering works
+
+Buffered Reading: Data is first loaded into a temporary buffer (RAM), then Python gives you chunks from there instead of going to disk every time.
+
+Buffered Writing: Data you write() goes into a buffer first, and only after the buffer is full (or file is closed/flushed) it is written to disk.

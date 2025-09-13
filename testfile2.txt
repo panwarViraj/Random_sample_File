@@ -1,0 +1,17 @@
+
+When to use logging.shutdown()?
+
+In long-running programs/services where you want to stop logging temporarily.
+
+Before forking or restarting a process (to avoid file corruption).
+
+In scripts where you want to make sure all logs are saved before exit.
+
+
+Summary
+
+logging.shutdown() → flushes logs + closes handlers.
+
+Called automatically on exit, but you can call it manually for safety.
+
+After shutdown, logging won’t work unless you reconfigure it again.
